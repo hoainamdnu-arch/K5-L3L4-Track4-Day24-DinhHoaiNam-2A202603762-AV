@@ -1,0 +1,64 @@
+[PASS] Đã reveal sau chẩn đoán
+[PASS] Có đúng một báo cáo cá nhân theo MSSV — report/individual/2A202603762_HoTen.md
+[PASS] Danh tính và seed mô phỏng 2D
+[PASS] TN A tồn tại
+[PASS] Dự đoán A đủ dài, hash và thứ tự đúng
+[PASS] TN A chọn đúng trên tuning
+[PASS] TN A eval đúng seed/cấu hình
+[PASS] TN A đủ lưới tuning, không trùng hay thiếu eval
+[PASS] TN A fingerprint và attempt
+[PASS] CSV A tồn tại
+[PASS] CSV A khớp JSON
+[PASS] TN B tồn tại
+[PASS] Dự đoán B đủ dài, hash và thứ tự đúng
+[PASS] TN B chọn đúng trên tuning
+[PASS] TN B eval đúng seed/cấu hình
+[PASS] TN B dùng lag đã chốt ở A — lag = 0.1
+[PASS] TN B đủ mô hình và ngưỡng phanh
+[PASS] TN B có mẫu dự đoán cho mỗi mô hình và seed
+[PASS] TN B đủ lưới tuning, không trùng hay thiếu eval
+[PASS] TN B fingerprint và attempt
+[PASS] CSV B tồn tại
+[PASS] CSV B khớp JSON
+[PASS] TN C tồn tại
+[PASS] Dự đoán C đủ dài, hash và thứ tự đúng
+[PASS] TN C chọn đúng trên tuning
+[PASS] TN C eval đúng seed/cấu hình
+[PASS] TN C dùng lag đã chốt ở A — lag = 0.1
+[PASS] TN C đủ lưới tuning, không trùng hay thiếu eval
+[PASS] TN C fingerprint và attempt
+[PASS] CSV C tồn tại
+[PASS] CSV C khớp JSON
+[PASS] Có diagnose trước reveal
+[PASS] Diagnose đúng seed, lag và fingerprint
+[PASS] Diagnose cũ hơn reveal và bản ghi không đổi
+[PASS] Reveal khớp ground truth mô phỏng 2D
+[PASS] Ngưỡng NIS/dof — 0.97707 / [0.6, 1.6]
+[PASS] Ngưỡng rmse_pos — 0.67789 / ≤ 0.894
+[PASS] Ngưỡng mota — 0.83572 / ≥ 0.677
+[PASS] Ngưỡng HOTA — 0.68485 / ≥ 0.56
+[PASS] Ngưỡng IDF1 — 0.89235 / ≥ 0.703
+[PASS] Ngưỡng nis_in_band — 0.95842 / ≥ 0.762
+[PASS] Ngưỡng nees_in_band — 0.69745 / ≥ 0.54
+[PASS] Ngưỡng fde6 — 1.16905 / ≤ 1.775
+[PASS] Ngưỡng diagnosis_accuracy — 0.75000 / ≥ 0.75
+[PASS] Nhật ký runs.csv tồn tại
+[PASS] Nhật ký đúng cột và tăng thời gian
+[PASS] Nhật ký predict A trước mọi lần chạy
+[PASS] Nhật ký A khớp attempt/hash
+[PASS] Nhật ký predict B trước mọi lần chạy
+[PASS] Nhật ký B khớp attempt/hash
+[PASS] Nhật ký predict C trước mọi lần chạy
+[PASS] Nhật ký C khớp attempt/hash
+[PASS] Nhật ký A chạy trước B và C
+[PASS] Nhật ký diagnose trước reveal
+[PASS] Commit chẩn đoán trước reveal
+[PASS] pytest TODO; bonus được skip — 30 passed, 1 skipped in 57.47s
+[INFO] Đang chạy lại TN A…
+[PASS] Chạy lại TN A, dung sai 0.0001
+[INFO] Đang chạy lại TN B…
+[PASS] Chạy lại TN B, dung sai 0.0001
+[INFO] Đang chạy lại TN C…
+[PASS] Chạy lại TN C, dung sai 0.0001
+[PASS] Chạy lại diagnose không dùng ground truth
+60/60 mục PASS
